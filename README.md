@@ -1,2 +1,2 @@
-# Demo
-Just checking 
+# Cafeteria Managment System
+
